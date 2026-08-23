@@ -7,6 +7,7 @@ size = Vector2(27, 23)
 
 [node name="Enemy" type="Area2D" unique_id=493023607]
 script = ExtResource("1_tt7e2")
+AttackRange = 20.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1965773990]
 
@@ -17,3 +18,6 @@ polygon = PackedVector2Array(0, 0, 0, 21, 24, 22, 24, 0)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=104527416]
 position = Vector2(12.5, 10.5)
 shape = SubResource("RectangleShape2D_ilta3")
+
+[node name="AttackTimer" type="Timer" parent="." unique_id=1708656254]
+one_shot = true

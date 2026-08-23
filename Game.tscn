@@ -92,21 +92,21 @@ size = Vector2(1154, 38)
 
 [node name="Game" type="Node2D" unique_id=1031384490]
 
-[node name="Player 1" type="CharacterBody2D" parent="." unique_id=1326557277]
-position = Vector2(130, 116)
+[node name="Player 1" type="CharacterBody2D" parent="." unique_id=1326557277 groups=["player"]]
+position = Vector2(32, 39)
 script = ExtResource("1_wbfu4")
 
 [node name="Sprite2D" type="Sprite2D" parent="Player 1" unique_id=808146060]
 
 [node name="Polygon2D" type="Polygon2D" parent="Player 1/Sprite2D" unique_id=719994386]
-position = Vector2(-105, -96)
+position = Vector2(-14, -18)
 polygon = PackedVector2Array(-2, -2, -1, 33, 29, 33, 29, 0, 29, 0)
 
 [node name="Camera2D" type="Camera2D" parent="Player 1" unique_id=1005913408]
 position = Vector2(141, 143)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player 1" unique_id=1404447924]
-position = Vector2(-91, -80)
+position = Vector2(-1, -2)
 shape = SubResource("RectangleShape2D_ilta3")
 
 [node name="DamageCoolDown" type="Timer" parent="Player 1" unique_id=863683670]
@@ -145,11 +145,9 @@ position = Vector2(0, 16)
 position = Vector2(595, 625)
 shape = SubResource("RectangleShape2D_2wt1p")
 
-[node name="Enemy" parent="." unique_id=493023607 instance=ExtResource("3_u44n3")]
-position = Vector2(821, 561)
-
 [node name="EnemySpawner" type="Node2D" parent="." unique_id=339632046]
 script = ExtResource("5_t88pq")
+MaxEnemies = 1
 EnemyScene = ExtResource("3_u44n3")
 
 [node name="SpawnPoint1" type="Marker2D" parent="EnemySpawner" unique_id=1351932755]
@@ -163,4 +161,3 @@ position = Vector2(831, 51)
 
 [connection signal="timeout" from="Player 1/DamageCoolDown" to="Player 1" method="OnDamageCooldownTimeout"]
 [connection signal="timeout" from="Player 1/InvincibilityFlashTimer" to="Player 1" method="OnInvincibilityFlashTimerTimeout"]
-[connection signal="body_entered" from="Enemy" to="Player 1" method="_on_body_entered"]
