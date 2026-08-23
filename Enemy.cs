@@ -1,5 +1,6 @@
 using Godot;
 using System;
+using Tutorial2;
 
 public partial class Enemy : Area2D
 {
@@ -7,13 +8,16 @@ public partial class Enemy : Area2D
 	public override void _Ready()
 	{
 		BodyEntered += OnBodyEntered;
+		GlobalHelper.Log("Enemy Ready!");
 	}
 
 	private void OnBodyEntered(Node2D body)
 	{
-		if (body is Player1 player)
+		GlobalHelper.Log($"Enemy detected: {body.Name}");
+
+		if (body is IDamageable damageable)
 		{
-			player.TakeDamage(10);
+			damageable.TakeDamage(10);
 		}
 	}
 }

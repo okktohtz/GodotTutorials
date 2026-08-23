@@ -2,7 +2,7 @@ using Godot;
 using System;
 using Tutorial2;
 
-public partial class Player1 : CharacterBody2D
+public partial class Player1 : CharacterBody2D, IDamageable
 {
 	[Export]
 	public float Speed = 150.0f;

@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://c0dfm0wjg70iu" path="res://Player1.cs" id="1_wbfu4"]
 [ext_resource type="Texture2D" uid="uid://cjk4ws36je6v3" path="res://icon.svg" id="2_xkndl"]
 [ext_resource type="PackedScene" uid="uid://8yk0pefqfml7" path="res://Enemy.tscn" id="3_u44n3"]
-[ext_resource type="Script" uid="uid://cmnel06ya4nw4" path="res://Enemy.cs" id="4_sb48q"]
+[ext_resource type="Script" uid="uid://yj5t7vt2hjrg" path="res://EnemySpawner.cs" id="5_t88pq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ilta3"]
 size = Vector2(34, 37)
@@ -147,7 +147,19 @@ shape = SubResource("RectangleShape2D_2wt1p")
 
 [node name="Enemy" parent="." unique_id=493023607 instance=ExtResource("3_u44n3")]
 position = Vector2(821, 561)
-script = ExtResource("4_sb48q")
+
+[node name="EnemySpawner" type="Node2D" parent="." unique_id=339632046]
+script = ExtResource("5_t88pq")
+EnemyScene = ExtResource("3_u44n3")
+
+[node name="SpawnPoint1" type="Marker2D" parent="EnemySpawner" unique_id=1351932755]
+position = Vector2(557, 416)
+
+[node name="SpawnPoint2" type="Marker2D" parent="EnemySpawner" unique_id=27556033]
+position = Vector2(27, 572)
+
+[node name="SpawnPoint3" type="Marker2D" parent="EnemySpawner" unique_id=1136579306]
+position = Vector2(831, 51)
 
 [connection signal="timeout" from="Player 1/DamageCoolDown" to="Player 1" method="OnDamageCooldownTimeout"]
 [connection signal="timeout" from="Player 1/InvincibilityFlashTimer" to="Player 1" method="OnInvincibilityFlashTimerTimeout"]
