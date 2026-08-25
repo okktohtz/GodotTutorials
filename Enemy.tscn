@@ -5,6 +5,60 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ilta3"]
 size = Vector2(27, 23)
 
+[sub_resource type="Animation" id="Animation_tt7e2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_s7bn3"]
+resource_name = "attack"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(2, 2), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_2hac7"]
+resource_name = "death"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(2, 2), Vector2(1e-05, 1e-05)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2hac7"]
+_data = {
+&"RESET": SubResource("Animation_tt7e2"),
+&"attack": SubResource("Animation_s7bn3"),
+&"death": SubResource("Animation_2hac7")
+}
+
 [node name="Enemy" type="Area2D" unique_id=493023607]
 script = ExtResource("1_tt7e2")
 AttackRange = 20.0
@@ -12,7 +66,7 @@ AttackRange = 20.0
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1965773990]
 
 [node name="Polygon2D" type="Polygon2D" parent="Sprite2D" unique_id=806590977]
-color = Color(0.527837, 0.26839545, 9.62615e-08, 1)
+color = Color(0.5294118, 1, 0, 1)
 polygon = PackedVector2Array(0, 0, 0, 21, 24, 22, 24, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=104527416]
@@ -21,3 +75,6 @@ shape = SubResource("RectangleShape2D_ilta3")
 
 [node name="AttackTimer" type="Timer" parent="." unique_id=1708656254]
 one_shot = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1310491137]
+libraries/ = SubResource("AnimationLibrary_2hac7")

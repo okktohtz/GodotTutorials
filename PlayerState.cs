@@ -9,9 +9,19 @@ namespace Tutorial2
     public enum PlayerState
     {
         Normal,
+        Attacking,
         Invincible,
         Dead,
         Respawning
+    }
+
+    public enum EnemyState
+    {
+        Idle,
+        Chasing,
+        Attacking,
+        Knockback,
+        Dead
     }
 
 }
