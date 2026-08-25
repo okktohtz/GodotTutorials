@@ -35,8 +35,17 @@ public partial class Enemy : Area2D,IDamageable
 	private double attackDurationRemaining = 0.0;
 	private double attackHitDelayRemaining = 0.0;
 	private bool attackHitApplied = false;
+	private bool isDead = false;
+	private WaveManager waveManager;
 	public override void _Ready()
 	{
+		waveManager = GetTree().GetFirstNodeInGroup("wave_manager") as WaveManager;
+
+		if (waveManager == null)
+		{
+			GlobalHelper.Log("WaveManager not found!");
+		}
+
 		animationPlayer =
 		GetNode<AnimationPlayer>("AnimationPlayer");
 
@@ -203,6 +212,9 @@ public partial class Enemy : Area2D,IDamageable
 
 	private async void Die()
 	{
+		if (isDead)
+			return;
+
 		ChangeState(EnemyState.Dead);
 
 		GlobalHelper.Log($"Enemy {EnemyId} died!");
@@ -218,6 +230,10 @@ public partial class Enemy : Area2D,IDamageable
 			GetTree().CreateTimer(0.3),
 			SceneTreeTimer.SignalName.Timeout
 		);
+
+		isDead = true;
+
+		waveManager?.EnemyDied();
 
 		QueueFree();
 	}
