@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://fpt7ntl4pfpm"]
+
+[ext_resource type="Script" uid="uid://rdmj1mas6vqk" path="res://Victory.cs" id="1_1xd76"]
+
+[node name="Victory" type="Control" unique_id=709101413]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1xd76")
+
+[node name="Background" type="ColorRect" parent="." unique_id=995241850]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5019608, 0, 1, 1)
+
+[node name="VictoryLabel" type="Label" parent="." unique_id=560407298]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -115.0
+offset_top = -198.0
+offset_right = 97.0
+offset_bottom = -131.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "VICTORY!"
+horizontal_alignment = 1
+
+[node name="VictoryMessage" type="Label" parent="." unique_id=1664849354]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -107.0
+offset_top = -134.0
+offset_right = 100.0
+offset_bottom = -89.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "You survived!"
+
+[node name="ButtonContainer" type="VBoxContainer" parent="." unique_id=1612964243]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = -30.0
+offset_right = 125.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="RestartButton" type="Button" parent="ButtonContainer" unique_id=1636806516]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+text = "Restart"
+
+[node name="MainMenuButton" type="Button" parent="ButtonContainer" unique_id=28002748]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+text = "Main Menu"

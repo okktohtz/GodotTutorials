@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cmyc07b0nldpy"]
+
+[ext_resource type="Script" uid="uid://b001kjeeu87du" path="res://MainMenu.cs" id="1_i26rj"]
+
+[node name="MainMenu" type="Control" unique_id=1092059317]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i26rj")
+
+[node name="Background" type="ColorRect" parent="." unique_id=2092242366]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.4397402, 0.4397402, 0.4397402, 1)
+
+[node name="TitleLabel" type="FoldableContainer" parent="." unique_id=1807717005]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -228.0
+offset_top = -208.0
+offset_right = 258.0
+offset_bottom = -125.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+title = "MY SURVIVAL GAME"
+title_alignment = 1
+
+[node name="MenuContainer" type="VBoxContainer" parent="." unique_id=1612766991]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StartButton" type="Button" parent="MenuContainer" unique_id=1472679701]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+text = "Start Game
+"
+
+[node name="QuitButton" type="Button" parent="MenuContainer" unique_id=543072991]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+text = "Quit"
+
+[node name="SubtitleLabel" type="Label" parent="." unique_id=1217568868]
+layout_mode = 0
+offset_left = 398.0
+offset_top = 204.0
+offset_right = 779.0
+offset_bottom = 254.0
+theme_override_font_sizes/font_size = 36
+text = "Survive. Fight. Escape."
+horizontal_alignment = 1

@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="Tutorial7"
+run/main_scene="uid://cmyc07b0nldpy"
 config/features=PackedStringArray("4.7", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*uid://dm02p72gyon48"
 
 [display]
 

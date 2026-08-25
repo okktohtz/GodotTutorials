@@ -23,5 +23,12 @@ namespace Tutorial2
         Knockback,
         Dead
     }
+    public enum GameState
+    {
+        MainMenu,
+        Playing,
+        GameOver,
+        Victory
+    }
 
 }

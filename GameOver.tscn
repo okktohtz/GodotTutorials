@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://co5kfsh5nppc2"]
+
+[ext_resource type="Script" uid="uid://1cw0dlkxnnik" path="res://GameOver.cs" id="1_40baj"]
+
+[node name="GameOver" type="Control" unique_id=1952024602]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_40baj")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1579326319]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.24875773, 0.24875773, 0.19117333, 1)
+
+[node name="GameOverLabel" type="Label" parent="." unique_id=1852067130]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -145.0
+offset_top = -147.0
+offset_right = 131.0
+offset_bottom = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="ButtonContainer" type="VBoxContainer" parent="." unique_id=297677734]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="RestartButton" type="Button" parent="ButtonContainer" unique_id=1799867436]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+text = "Restart"
+
+[node name="MainMenuButton" type="Button" parent="ButtonContainer" unique_id=318312878]
+custom_minimum_size = Vector2(250, 60)
+layout_mode = 2
+text = "Main Menu"
