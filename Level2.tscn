@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://rwwfeta7fr3i"]
+
+[ext_resource type="Script" uid="uid://bd37cp5gnl56i" path="res://Level2.cs" id="1_8mrap"]
+[ext_resource type="PackedScene" uid="uid://dmnt4ygire48" path="res://player1.tscn" id="2_q04gf"]
+[ext_resource type="PackedScene" uid="uid://u1bpqfgqq8hf" path="res://Portal.tscn" id="3_s8dg4"]
+
+[node name="Level2" type="Node2D" unique_id=2125084281]
+script = ExtResource("1_8mrap")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1035009211]
+
+[node name="Label" type="Label" parent="." unique_id=1183355043]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "WELCOME TO LEVEL 2"
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=1076600456]
+position = Vector2(576, 324)
+
+[node name="Player 1" parent="." unique_id=1528121145 instance=ExtResource("2_q04gf")]
+position = Vector2(576, 324)
+
+[node name="Portal" parent="." unique_id=2089599690 instance=ExtResource("3_s8dg4")]
+position = Vector2(32, 50)

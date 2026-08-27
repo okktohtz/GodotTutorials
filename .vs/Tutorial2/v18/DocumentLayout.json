@@ -1,9 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Roxas Foong\\Documents\\tutorial-7\\",
+  "WorkspaceRootPath": "C:\\Users\\Roxas Foong\\GodotTutorials\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|c:\\users\\roxas foong\\documents\\tutorial-7\\player1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|c:\\users\\roxas foong\\godottutorials\\portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|solutionrelative:portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|c:\\users\\roxas foong\\godottutorials\\level2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|solutionrelative:level2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|c:\\users\\roxas foong\\godottutorials\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|solutionrelative:gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|c:\\users\\roxas foong\\godottutorials\\player1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7E8AB891-2CD2-480D-AF94-516CA581C543}|Tutorial2.csproj|solutionrelative:player1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -14,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,16 +38,53 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Player1.cs",
-              "DocumentMoniker": "C:\\Users\\Roxas Foong\\Documents\\tutorial-7\\Player1.cs",
-              "RelativeDocumentMoniker": "Player1.cs",
-              "ToolTip": "C:\\Users\\Roxas Foong\\Documents\\tutorial-7\\Player1.cs",
-              "RelativeToolTip": "Player1.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAYwDUAAAAXAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Level2.cs",
+              "DocumentMoniker": "C:\\Users\\Roxas Foong\\GodotTutorials\\Level2.cs",
+              "RelativeDocumentMoniker": "Level2.cs",
+              "ToolTip": "C:\\Users\\Roxas Foong\\GodotTutorials\\Level2.cs",
+              "RelativeToolTip": "Level2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-20T07:25:44.394Z",
+              "WhenOpened": "2026-08-26T02:16:33.528Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\Roxas Foong\\GodotTutorials\\GameManager.cs",
+              "RelativeDocumentMoniker": "GameManager.cs",
+              "ToolTip": "C:\\Users\\Roxas Foong\\GodotTutorials\\GameManager.cs",
+              "RelativeToolTip": "GameManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwC0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T02:15:31.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Portal.cs",
+              "DocumentMoniker": "C:\\Users\\Roxas Foong\\GodotTutorials\\Portal.cs",
+              "RelativeDocumentMoniker": "Portal.cs",
+              "ToolTip": "C:\\Users\\Roxas Foong\\GodotTutorials\\Portal.cs",
+              "RelativeToolTip": "Portal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-26T01:53:03.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player1.cs",
+              "DocumentMoniker": "C:\\Users\\Roxas Foong\\GodotTutorials\\Player1.cs",
+              "RelativeDocumentMoniker": "Player1.cs",
+              "ToolTip": "C:\\Users\\Roxas Foong\\GodotTutorials\\Player1.cs",
+              "RelativeToolTip": "Player1.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-20T07:25:44.394Z"
             }
           ]
         }

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://u1bpqfgqq8hf"]
+
+[ext_resource type="Script" uid="uid://6f0xhhpfaejs" path="res://Portal.cs" id="1_4hdyq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ilta3"]
+size = Vector2(64, 64)
+
+[node name="Portal" type="Area2D" unique_id=2089599690]
+script = ExtResource("1_4hdyq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1047910730]
+shape = SubResource("RectangleShape2D_ilta3")
+debug_color = Color(0.6117647, 1, 1, 0.2901961)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=225511885]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=350660671]
+polygon = PackedVector2Array(-32, -32, -32, 32, 32, 32, 32, -32, 32, -32)

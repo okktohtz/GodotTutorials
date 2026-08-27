@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://dmnt4ygire48"]
+
+[ext_resource type="Script" uid="uid://c0dfm0wjg70iu" path="res://Player1.cs" id="1_ng0wg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ilta3"]
+size = Vector2(34, 37)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ssuy3"]
+radius = 40.0
+
+[sub_resource type="Animation" id="Animation_sb48q"]
+resource_name = "Attack"
+length = 0.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.001, 0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(2, 2), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_t88pq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r0x5m"]
+_data = {
+&"Attack": SubResource("Animation_sb48q"),
+&"RESET": SubResource("Animation_t88pq")
+}
+
+[node name="Player 1" type="CharacterBody2D" unique_id=1528121145 groups=["player"]]
+script = ExtResource("1_ng0wg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=894286325]
+
+[node name="Polygon2D" type="Polygon2D" parent="Sprite2D" unique_id=588842861]
+position = Vector2(-14, -18)
+polygon = PackedVector2Array(-2, -2, -1, 33, 29, 33, 29, 0, 29, 0)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1090619661]
+position = Vector2(141, 143)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=315729536]
+position = Vector2(-1, -2)
+shape = SubResource("RectangleShape2D_ilta3")
+
+[node name="DamageCoolDown" type="Timer" parent="." unique_id=1306993839]
+one_shot = true
+
+[node name="InvincibilityFlashTimer" type="Timer" parent="." unique_id=769971389]
+wait_time = 0.1
+
+[node name="AttackArea" type="Area2D" parent="." unique_id=79270573]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea" unique_id=1322991739]
+shape = SubResource("CircleShape2D_ssuy3")
+
+[node name="Attack" type="AnimationPlayer" parent="." unique_id=68635229]
+libraries/ = SubResource("AnimationLibrary_r0x5m")
+
+[connection signal="timeout" from="DamageCoolDown" to="." method="OnDamageCooldownTimeout"]
+[connection signal="timeout" from="InvincibilityFlashTimer" to="." method="OnInvincibilityFlashTimerTimeout"]
