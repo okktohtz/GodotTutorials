@@ -9,6 +9,15 @@ public partial class Portal : Area2D
 	public string PortalID = "";
 	public override void _Ready()
 	{
+		var connections = PortalManager.Instance.Connections;
+
+		foreach (var connection in connections)
+		{
+			GlobalHelper.Log(
+				$"{connection.PortalName} -> {connection.SceneName}"
+			);
+		}
+
 		BodyEntered += OnBodyEntered;
 
 		if (string.IsNullOrEmpty(TargetScene))

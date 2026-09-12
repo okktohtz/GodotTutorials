@@ -9,6 +9,15 @@ public partial class MainMenu : Control
 	GameManager gameManager;
 	public override void _Ready()
 	{
+		var connections = PortalManager.Instance.Connections;
+
+		foreach (var connection in connections)
+		{
+			GlobalHelper.Log(
+				$"{connection.PortalName} -> {connection.SceneName}"
+			);
+		}
+
 		gameManager = GetNode<GameManager>("/root/GameManager");
 		GlobalHelper.Log($"Current State: {gameManager.CurrentState}");
 		startButton = GetNode<Button>("MenuContainer/StartButton");
